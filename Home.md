@@ -6,4 +6,4 @@ Each meetup will start with a short welcome introduction, then some R news and i
 
 The meetups shall take place at locations in and around Heidelberg and Mannheim, preferably near the train station. This year, meetups will in general take place at Dezernat 16 "in der alten Feuerwache Heidelberg" (Seminarraum upstairs), Emil-Maier-Str. 16, 69115 Heidelberg, in 5 minutes walking distance from the main station.
 
-See [Meetings 2020](../Meetings-2020) for the planned meetings this year.
+See [Meetings 2020](Meetings-2020) for the planned meetings this year.
