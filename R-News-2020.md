@@ -12,9 +12,6 @@ Videos on <https://resources.rstudio.com/rstudio-conf-2020>
 
 Google Summer of Projects: R-GSoC 2020  
 <https://github.com/rstats-gsoc/gsoc2020/wiki>  
-Planning Phase: Inspect and propose student projects  
-See for example: [MiniZinc Interface for R](https://github.com/rstats-gsoc/gsoc2020/wiki/MiniZinc-Interface-for-R)
-
 
 #### MARCH
 
