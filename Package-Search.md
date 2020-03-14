@@ -1,6 +1,4 @@
-## Some Package Tips
-
-### R Searching
+### Searching Packages
 
 #### R Base search functions
 
@@ -57,5 +55,3 @@ pkg_search("augmented lagrangian")
 ```r
 ps() ... more()     # more details
 ```
-
-----
