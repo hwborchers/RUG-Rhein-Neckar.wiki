@@ -1,11 +1,15 @@
-## Proposed Talks
+### Proposed Talks 2020
 
-#### Normal Talks (~ 30-40 min)
+Please let us know which proposed talks you are interested in, which other themes you would like to suggest, and the presentations you would like to give yourself in 2020.
 
-* Subgroup Discovery as an EDA technique
-* Extreme Value Theory (E. Gumbel)
+'Lightning talks' can just be short introductions to R packages that you think are new (to this audience) or provide helpful features. Slides are not necessary, a "live intro" to the package would be highly welcome.
 
-#### Lightning Talks (~ 7-10 min)
+#### Lightning Talks (~ 10-15 min)
 
-* Compare 'key-value' databases in R
-* Package Cubist: Linear regression trees  
+* Package Cubist: Linear regression trees (HwB)
+
+#### Presentations (~ 30-40 min)
+
+* Subgroup Discovery as an EDA technique (HwB)
+* Extreme Value Theory and E. Gumbel (HwB)
+* Results from the Google Summer of Code (HwB)
