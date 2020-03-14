@@ -8,11 +8,6 @@ Videos on <https://resources.rstudio.com/rstudio-conf-2020>
 * State of the tidyverse - Hadley Wickham
 * Journalism with RStudio, R, and the tidyverse - Larry Fenn
 
-#### FEBRUARY
-
-Google Summer of Projects: R-GSoC 2020  
-<https://github.com/rstats-gsoc/gsoc2020/wiki>  
-
 #### MARCH
 
 NEW: R version 4.0.0  
