@@ -1,4 +1,4 @@
-## R NEWS 2020
+### Selected R NEWS 2020
 
 #### JANUARY
 
