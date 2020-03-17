@@ -1,14 +1,17 @@
 ## Planned Meetings 2020
 
-### March Meeting
-Date and Time: *Tue, March 17, 7:00 p.m.*  
+### April Meeting
+Date and Time: *Tue, April 21, 7:00 p.m.*  
 Place/Location: *Seminarraum, Dezernat 16, Heidelberg*
 
-NOTE: This meeting has been **cancelled** because of the Corona-virus pandemic !
+Presentation: "Subgroup Discovery as an EDA Approach", ~30 mins, Hans W. Borchers
+
+NOTE: This meeting may be cancelled because of Corona-virus pandemic !
 
 ----
 ### Proposed Meeting Dates 2020
- 
+Tue, Feb 11, 2020 (planning session)  
+Tue, March 17, 2020 (cancelled)  
 Tue, April 21, 2020  
 Tue, May 12, 2020  
 Tue, June 16, 2020  
