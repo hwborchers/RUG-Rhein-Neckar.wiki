@@ -4,7 +4,7 @@
 Date and Time: *Tue, April 21, 7:00 p.m.*  
 Place/Location: *Seminarraum, Dezernat 16, Heidelberg*
 
-Presentation: "Subgroup Discovery as an EDA Approach", ~30 mins, Hans W. Borchers
+Presentation: "Subgroup Discovery - a data mining technique", ~30 mins, Hans W. Borchers
 
 NOTE: This meeting may be cancelled because of Corona-virus pandemic !
 
