@@ -6,16 +6,15 @@ Please let us know which proposed talks you are interested in, which other theme
 
 #### Lightning Talks (~ 10-15 min)
 
-* Package Cubist: Linear regression trees (HwB)
+* Package Cubist: Linear regression trees
 
 #### Presentations (~ 30-40 min)
 
-* Subgroup Discovery as an EDA technique (HwB)
+* Subgroup Discovery a data mining technique (HwB)
 * Extreme Value Theory and E. Gumbel (HwB)
 * Results from the Google Summer of Code (HwB)
 
 #### Questions / Discussions
 
 * "How to list all external functions called in a package?"
-* "What are your preferred NoSQL databases and key-vales stores in R?"
 * etc.
