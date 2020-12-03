@@ -1,1 +1,1 @@
-## Searching Packages
+This page intentionally left blank.
