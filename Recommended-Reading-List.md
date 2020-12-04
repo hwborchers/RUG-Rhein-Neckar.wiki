@@ -1,17 +1,5 @@
 # New Year's Reading List 2020/21
 
-## News
-
-* Meetup R User Group Rein-Neckar\
-  https://github.com/hwborchers/RUG-Rhein-Neckar
-
-* Base R Optimization cheatsheet\
-  https://github.com/hwborchers/CheatSheets/blob/main/Base%20R%20Optim%20Cheatsheet.pdf
-
-* RStudio preview version 1.4\
-  mit "rainbow parentheses" and "visual editor" für RMarkdown\
-  https://rstudio.com/products/rstudio/download/preview/
-
 ## About R
 
 * R manuals as Bookdown
