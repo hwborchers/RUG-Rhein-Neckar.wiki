@@ -70,6 +70,12 @@ For instance, R.J.Hyndman's "Forecasting: Principles and Practice", H.Wickham's 
 * Getting Started with Keras\
   https://tensorflow.rstudio.com/guide/keras/
 
+* mlr3 Book
+  https://mlr3-book.mlr-org.com
+
+* tidymodels with R
+  https://www.tmwr.org
+
 ### Bayesian Analysis
 
 * Introduction to Bayesian Statistics (Rasmus Baath, 2017)\
