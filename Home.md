@@ -1,6 +1,6 @@
 ## More Meetup Information
 
-There are several Meetup groups nearby with interesting events and presentations that are worth considering to visit them from time to time. Some other groups nearby, such as Straßburg, Basel, or Frankfurt a.M., are inactive at the moment because of the Covid-19 pandemic.
+There are several Meetup groups nearby with interesting events and presentations that are worth considering to visit them from time to time. Some other groups nearby, such as Strasbourg, Basel, or Frankfurt a.M., are inactive at the moment because of the Covid-19 pandemic.
 
 * Wiesbaden R User Group\
   https://www.meetup.com/Wiesbaden-R-Users-Group/
