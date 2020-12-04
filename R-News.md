@@ -1,1 +1,16 @@
 ## R News 2021
+
+...
+
+## R News 2020
+
+*November 2020*\
+The [RStudio preview](https://rstudio.com/products/rstudio/download/preview/) version 1.4 comes with a new "visual editor" for R Markdown files and with "rainbow parentheses" for code snippets. This will make it possible to use RStudio with R Markdown for presentations, quite similar to Jupyter notebooks.
+ 
+*September 2020*\
+The [Base R Optimization cheatsheet](https://github.com/hwborchers/CheatSheets/blob/main/Base%20R%20Optim%20Cheatsheet.pdf) by J. Nash and H.W. Borchers "[...] is a quick guide to optimization tools present in the base distribution of the R software for statistical computing."
+
+*10 July 2020* &nbsp;&nbsp;&nbsp; **UseR 2020 Conference**\
+The "UseR 2020 Conference" (and its "European Hub") from July 7--11 was/were held as an online event. The video talks are available on Contributed sessions and on Youtube. The 'Breakout' and 'keynote' sessions can be found on the Agenda page, a three hour recording at Welcome and R core event. For instance, the discussion on "New Developments in R 4.0.0 and Beyond" starts at 1:34 hours.
+
+
