@@ -11,6 +11,6 @@ The [RStudio preview](https://rstudio.com/products/rstudio/download/preview/) ve
 The [Base R Optimization cheatsheet](https://github.com/hwborchers/CheatSheets/blob/main/Base%20R%20Optim%20Cheatsheet.pdf) by J. Nash and H.W. Borchers "[...] is a quick guide to optimization tools present in the base distribution of the R software for statistical computing."
 
 *10 July 2020* &nbsp;&nbsp;&nbsp; **UseR 2020 Conference**\
-The "UseR 2020 Conference" (and its "European Hub") from July 7--11 was/were held as an online event. The video talks are available on Contributed sessions and on Youtube. The 'Breakout' and 'keynote' sessions can be found on the Agenda page, a three hour recording at Welcome and R core event. For instance, the discussion on "New Developments in R 4.0.0 and Beyond" starts at 1:34 hours.
+The [UseR 2020 Conference](https://user2020.r-project.org) (and its [European Hub](https://user2020muc.r-project.org)) from July 7--11 was/were held as an online event. The video talks are available on Contributed sessions and on Youtube. The 'Breakout' and 'keynote' sessions can be found on the Agenda page, a three hour recording at Welcome and R core event. For instance, the discussion on "New Developments in R 4.0.0 and Beyond" starts at 1:34 hours.
 
 
