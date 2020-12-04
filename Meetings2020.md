@@ -12,16 +12,18 @@ Material from these discussions can be found at the [mlr3examples](https://githu
 * _Tue, Nov 17_ &nbsp;&nbsp;&nbsp; Aspects of R and Julia
 * _Tue, Dec  8_ &nbsp;&nbsp;&nbsp; New Year's Reading List
 
+### Externe Kurzvorträge
 
 Though a member of the Rhein-Neckar user group, H.W. Borchers gave three online talks at the Wiesbaden user group in its "coffee break" series:
 
 * _Wed, Dec 2, 2020_ &nbsp;&nbsp;&nbsp; Nichtlineare Regression\
   'nls()' in Base R ist eine häufig verwendete Funktion zur "least-squares" Schätzungen der Parameter eines nichtlinearen Modells; ihre Implementierung hat jedoch schwerwiegende Probleme und Einschränkungen. Wir werden Alternativen erörtern, die in R-Paketen verfügbar sind -- und auch, wie Einschränkungen, z.B. Positivitätsbedingungen, für die gesuchten Parameter einbezogen werden können.\
-[Nichtlineare Regression in R](https://rpubs.com/hwborchers/698786)
+  [Nichtlineare Regression in R](https://rpubs.com/hwborchers/698786)
 
 * _Wed, Sep 16, 2020_ &nbsp;&nbsp;&nbsp; R und das S4 Objekt-System\
-  Beschreibt das S4 Klassensystem anhand einer Implementierung des Gauss'schen Gesetzes zur Fehlerfortpflanzung; die notwendigen arithmetischen Operationen werden als Operationen auf den S4 Objekten realisiert.
+  Beschreibt das S4 Klassensystem anhand einer Implementierung des Gauss'schen Gesetzes zur Fehlerfortpflanzung; die notwendigen arithmetischen Operationen werden als Operationen auf den S4 Objekten realisiert. Ein analoges Beispiel für "dual numbers" findet man hier:\
+  [R Dual Numbers](https://github.com/hwborchers/RDualNumbers)
 
 * _Wed, Jun 24, 2020_ &nbsp;&nbsp;&nbsp; Subgroup Discovery mit R\
   Subgroup Discovery (SD) ist eine Technik des beschreibenden und explorativen Data Minings. Es werden 'interessante' Teilmengen der Daten identifiziert, in Hinblick auf ein für die jeweilige Anwendung wichtiges Merkmal. SD ist von praktischer Relevanz für wissenschaftliche wie geschäftliche Datenanalysen und kann für Analysten wie Kunden überraschende Einblicke in die Daten liefern. Ein R Paket wird vorgestellt, das diese Methode implementiert.\
-[Subgroup Discovery - rsubgroup package](https://rpubs.com/hwborchers/630659)
+  [Subgroup Discovery - rsubgroup package](https://rpubs.com/hwborchers/630659)
