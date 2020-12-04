@@ -71,7 +71,7 @@ For instance, R.J.Hyndman's "Forecasting: Principles and Practice", H.Wickham's 
   https://tensorflow.rstudio.com/guide/keras/
 
 * mlr3 Book
-  https://mlr3-book.mlr-org.com
+  https://mlr3book.mlr-org.com
 
 * tidymodels with R
   https://www.tmwr.org
