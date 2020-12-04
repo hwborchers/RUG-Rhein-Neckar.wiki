@@ -8,7 +8,7 @@ There are several Meetup groups nearby with interesting events and presentations
 * Köln R User Group\
   https://www.meetup.com/KoelnRUG/
 
-The R User Community site lets you explore all Meetup Groups about R or Data Science worldwide resp. all R-Ladies groups in the form of dashboards. (This was the outcome of a "Google Summer of Code" (GSoC) project in 2019.
+The following R User Community site lets you explore all Meetup Groups about R or Data Science worldwide resp. all R-Ladies groups in the form of dashboards. (This was the outcome of a "Google Summer of Code" (GSoC) project in 2019.)
 
 * R User Community\
   https://benubah.github.io/r-community-explorer/rugs.html
