@@ -63,6 +63,11 @@ Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaS
 * tidymodels with R
   https://www.tmwr.org
 
+### Deep Learning
+
+* Deep Learning (Goodfellow et al.)
+  https://deeplearningbook.org
+
 * Getting Started with Keras\
   https://tensorflow.rstudio.com/guide/keras/
 
