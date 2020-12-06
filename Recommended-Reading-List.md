@@ -65,7 +65,7 @@ Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaS
 
 ### Deep Learning
 
-* Deep Learning (Goodfellow et al.)
+* Deep Learning (Goodfellow et al., 2016)
   https://deeplearningbook.org
 
 * Getting Started with Keras\
