@@ -55,9 +55,9 @@ Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaS
 * mlr3 Book
   https://mlr3book.mlr-org.com
 
-* DALEX: Explanatory Model Analysis &nbsp;&nbsp; https://pbiecek.github.com/ema/\
-  Explore, explain, and examine predictive models. With examples in R and Python\
-  ModelStudio &nbsp;&nbsp; https://modelstudio.drwhy.ai/
+* DALEX: Explanatory Model Analysis &nbsp;&nbsp; https://pbiecek.github.com/ema/  
+  Explore, explain, and examine predictive models. With examples in R and Python  
+  ModelStudio &nbsp;&nbsp; https://modelstudio.drwhy.ai  
   Interactive Studio for explanatory model analysis
 
 * tidymodels with R
