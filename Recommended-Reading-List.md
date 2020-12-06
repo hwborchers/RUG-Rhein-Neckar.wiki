@@ -39,7 +39,9 @@
 * Bookdown books on the Web
   https://bookdown.org/
 
-For instance, R.J.Hyndman's "Forecasting: Principles and Practice", H.Wickham's "Advanced R" and "R Packages", or Y.Xie's "R Markdown: The Definite Guide". Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaScript with R".
+For instance, R.J.Hyndman's "Forecasting: Principles and Practice", H.Wickham's "Advanced R" and "R Packages",\
+Y.Xie's "R Markdown: The Definite Guide" or "R for Data Science" by Wickham and Grolemund.\
+Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaScript with R".
 
 ## Youtube talks
 
