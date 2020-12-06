@@ -11,9 +11,6 @@
 * Source code of R packages
   https://github.com/cran
 
-* Learn the Tidyverse (R for Data Science)
-  https://www.tidyverse.org/learn/
-
 ## R Graphics
 
 * ggplot2: Elegant Graphics for Data Analysis
