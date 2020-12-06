@@ -31,13 +31,13 @@
   https://moderndive.com
 
 * Get Started with R Markdown (RStudio)\
-  https://markdown.rstudio.com/lesson-1.html
+  https://rmarkdown.rstudio.com/lesson-1.html
 
 * Bookdown books on the Web
   https://bookdown.org/
 
 For instance, R.J.Hyndman's "Forecasting: Principles and Practice", H.Wickham's "Advanced R" and "R Packages",\
-Y.Xie's "R Markdown: The Definite Guide" or "R for Data Science" by Wickham and Grolemund.\
+Y.Xie's "R Markdown: The Definite Guide" or "R for Data Science" by Wickham and Grolemund (Tidyverse).\
 Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaScript with R".
 
 ## Youtube talks
