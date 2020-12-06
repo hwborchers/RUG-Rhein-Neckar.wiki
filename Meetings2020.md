@@ -16,6 +16,7 @@ Material from these discussions can be found at the [mlr3examples](https://githu
 
 Online talks at the Wiesbaden user group in its "coffee break" series:
 
-* _Wed, Dec 2, 2020_ &nbsp;&nbsp;&nbsp; Nichtlineare Regression
-* _Wed, Sep 16, 2020_ &nbsp;&nbsp;&nbsp; R und das S4 Objekt-System
 * _Wed, Jun 24, 2020_ &nbsp;&nbsp;&nbsp; Subgroup Discovery mit R
+* _Wed, Sep 16, 2020_ &nbsp;&nbsp;&nbsp; R und das S4 Objekt-System
+* _Wed, Dec 2, 2020_ &nbsp;&nbsp;&nbsp; Nichtlineare Regression
+
