@@ -52,14 +52,18 @@ Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaS
 * Boehmke and Greenwell: Hands-On Machine Learning with R\
   https://bradleyboehmke.github.io/HOML/
 
-* Getting Started with Keras\
-  https://tensorflow.rstudio.com/guide/keras/
-
 * mlr3 Book
   https://mlr3book.mlr-org.com
 
+* DALEX: Explanatory Model Analysis\
+  Explore, explain, and examine predictive models. With examples in R and Python\
+  https://pbiecek.github.com/ema
+
 * tidymodels with R
   https://www.tmwr.org
+
+* Getting Started with Keras\
+  https://tensorflow.rstudio.com/guide/keras/
 
 ### Bayesian Analysis
 
