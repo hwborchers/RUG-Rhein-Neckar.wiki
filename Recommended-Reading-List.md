@@ -45,6 +45,9 @@ Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaS
 * J.Blitzstein: Introduction to Probability (Harvard Course 2013)\
   https://www.youtube.com/results?search_query=Blitzstein
 
+* S. Elsinghorst: Deep Learning with Keras and TensorFlow in R (UseR 2020)\
+  https://www.youtube.com/watch?v=uBISMeExoqk&feature=youtu.be
+
 ## Special interests
 
 ### Machine Learning
