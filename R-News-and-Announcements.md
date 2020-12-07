@@ -1,7 +1,7 @@
 ## R News 2021
 
 *January 21, 2021* &nbsp;&nbsp; [rstudio::global](https://rstudio.com/conference/)\
-The RStudio Conference 2021 will be a 24-hour global virtual event with 3 keynotes, 30 talks, and many lightning talks and feather sessions.
+The RStudio Conference 2021 will be a 24-hour global virtual online event with 3 keynotes, 30 talks, and many lightning talks and feather sessions.
 
 ## R News 2020
 
