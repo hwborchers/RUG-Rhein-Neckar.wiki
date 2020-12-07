@@ -4,9 +4,11 @@ Please let us know which proposed talks you are interested in, which other theme
 
 'Lightning talks' can just be short introductions to R packages that you think are new (to this audience) or provide helpful features. Slides are not necessary, a "live intro" to the package could be highly welcome.
 
-### Suggested Themes
+### Suggested packages
 
-* Tidymodels
+* Tidymodels &nbsp;&nbsp; https://www.tidymodels.org/start
+
+### Suggested themes
 
 * Using Keras/TensorFlow with R
 
