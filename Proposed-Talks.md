@@ -6,6 +6,8 @@ Please let us know which proposed talks you are interested in, which other theme
 
 ### Suggested packages
 
+* caret &nbsp;&nbsp; http://topepo.github.io/caret/
+
 * Tidymodels &nbsp;&nbsp; https://www.tidymodels.org/start
 
 ### Suggested themes
