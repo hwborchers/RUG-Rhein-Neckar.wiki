@@ -9,3 +9,5 @@
 
 * Package **RWeka** with function `M5P()`\
   "R interfaces to Weka regression and classification tree learners."
+
+See [Linear regression tree models](https://rpubs.com/hwborchers/701464) on R-pubs
