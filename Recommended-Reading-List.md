@@ -13,17 +13,26 @@
 * A compendium of clean graphs in R\
   https://www.shinyapps.org/apps/RGraphCompendium/index.php
 
-## Bookdown books
+## RStudio and the Tidyverse
 
-* The Big Book of R
-  https://www.bigbookofr.com/
+* R Markdown homepage https://rmarkdown.rstudio.com/  
+  with [Get Started with R Markdown](https://rmarkdown.rstudio.com/lesson-1.html)
+  
+
+* RStudio [Cheatsheets](https://rstudio.com/resources/cheatsheets/),
+  [Books](https://rstudio.com/resources/books/), and
+  [R Packages](https://rstudio.com/products/rpackages/)
+
+* R for Data Science https://r4ds.had.co.nz/
 
 * Statistical Inference via Data Science:
     A ModernDive into R and the Tidyverse\
   https://moderndive.com
 
-* Get Started with R Markdown (RStudio)\
-  https://rmarkdown.rstudio.com/lesson-1.html
+## Bookdown books
+
+* The Big Book of R
+  https://www.bigbookofr.com/
 
 * Bookdown books on the Web
   https://bookdown.org/
@@ -63,14 +72,3 @@ Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaS
 
 * torch package &nbsp;&nbsp; https://torch.mlverse.org/docs/  
   Provides functionality to define and train neural networks similar to 'PyTorch'.
-
-### Bayesian Analysis
-
-* Introduction to Bayesian Statistics (Rasmus Baath, 2017)\
-  https://www.youtube.com/watch?v=3OJEae7Qb_o
-
-* Applied Bayesian Statistics Using Stan and R (D. Cohen, Mannheim 2020)\
-  https://www.mzes.uni-mannheim.de/socialsciencedatalab/article/applied-bayesian-statistics/
-
-* Stan User's Guide\
-  https://mc-stan.org/docs/2_25/stan-users-guide/index.html
