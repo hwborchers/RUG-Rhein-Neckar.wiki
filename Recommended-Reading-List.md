@@ -13,15 +13,6 @@
 * A compendium of clean graphs in R\
   https://www.shinyapps.org/apps/RGraphCompendium/index.php
 
-## RStudio
-
-* R Markdown homepage
-  https://rmarkdown.rstudio.com/
-
-* RStudio [Cheatsheets](https://rstudio.com/resources/cheatsheets/),
-  [Books](https://rstudio.com/resources/books/), and
-  [R Packages](https://rstudio.com/products/rpackages/)
-
 ## Bookdown books
 
 * The Big Book of R
