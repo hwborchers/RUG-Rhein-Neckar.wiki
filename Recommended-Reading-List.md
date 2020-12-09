@@ -1,27 +1,28 @@
 # New Year's Reading List 2020/21
 
-## About R
-
-* R manuals as Bookdown
-  https://colinfay.me/r-manuals/
-
-* RStudio Cheatsheets
-  https://rstudio.com/resources/cheatsheets/
-
-* Source code of R packages
-  https://github.com/cran
-
 ## R Graphics
 
 * ggplot2: Elegant Graphics for Data Analysis
   https://ggplot2-book.org
 
+* A ggplot2 tutorial for beautiful plotting in R\
+  https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/
+
 * The R Graph Gallery https://www.r-graph-gallery.com
 
-* A Compendium of Clean Graphs in R\
+* A compendium of clean graphs in R\
   https://www.shinyapps.org/apps/RGraphCompendium/index.php
 
-## Reading material
+## RStudio
+
+* R Markdown homepage
+  https://rmarkdown.rstudio.com/
+
+* RStudio [Cheatsheets](https://rstudio.com/resources/cheatsheets/),
+  [Books](https://rstudio.com/resources/books/), and
+  [R Packages](https://rstudio.com/products/rpackages/)
+
+## Bookdown books
 
 * The Big Book of R
   https://www.bigbookofr.com/
@@ -39,14 +40,6 @@
 For instance, R.J.Hyndman's "Forecasting: Principles and Practice", H.Wickham's "Advanced R" and "R Packages",\
 Y.Xie's "R Markdown: The Definite Guide" or "R for Data Science" by Wickham and Grolemund (Tidyverse).\
 Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaScript with R".
-
-## Youtube talks
-
-* J.Blitzstein: Introduction to Probability (Harvard Course 2013)\
-  https://www.youtube.com/results?search_query=Blitzstein
-
-* S. Elsinghorst: Deep Learning with Keras and TensorFlow in R (UseR 2020)\
-  https://www.youtube.com/watch?v=uBISMeExoqk&feature=youtu.be
 
 ## Special interests
 
@@ -73,6 +66,12 @@ Many more on the [archive](https://bookdown.org/home/archive/) page, e.g. "JavaS
 
 * Getting Started with Keras\
   https://tensorflow.rstudio.com/guide/keras/
+
+* S. Elsinghorst: Deep Learning with Keras and TensorFlow in R (UseR 2020)\
+  https://www.youtube.com/watch?v=uBISMeExoqk&feature=youtu.be
+
+* torch package &nbsp;&nbsp; https://torch.mlverse.org/docs/  
+  Provides functionality to define and train neural networks similar to 'PyTorch'.
 
 ### Bayesian Analysis
 
