@@ -1,5 +1,8 @@
 ## R News 2021
 
+*April 2021* &nbsp;&nbsp; R version 4.1 (new features)\
+R will provide a simple native pipe syntax ‘|>’ as well as a shorthand notation for creating functions, e.g. ‘\(x) x + 1’ is parsed as ‘function(x) x + 1’. These features are experimental and may change prior to release.
+
 *January 21, 2021* &nbsp;&nbsp; [rstudio::global](https://rstudio.com/conference/)\
 The RStudio Conference 2021 will be a 24-hour global virtual online event with 3 keynotes, 30 talks, and many lightning talks and feather sessions.
 
