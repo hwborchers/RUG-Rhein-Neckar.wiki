@@ -2,7 +2,7 @@
 
 At the moment there are no planned meetings in 2021.
 
-**January Meeting**
+**January Meeting** (preliminary)
 
 * Discuss next meetings: dates, topics, lightning talks, etc.
 * RStudio packages: *distill*, *htmlwidgets*, *flexdashboard*, ...
