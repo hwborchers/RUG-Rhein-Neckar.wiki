@@ -5,7 +5,7 @@ At the moment there are no planned meetings in 2021.
 **January Meeting** (preliminary)
 
 * Discuss next meetings: dates, topics, lightning talks, etc.
-* Lightning talks: *distill* package, ...
+* Lightning talks: *distill* package, *vote* package, ...
 * R news, e.g. interesting packages, videos, or blog posts
 * Question(s): How to find challenging datasets
 
