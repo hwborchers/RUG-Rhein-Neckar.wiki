@@ -9,7 +9,7 @@ Please let us know which proposed talks you are interested in, which other theme
 * [Tidymodels](https://www.tidymodels.org/start) &nbsp;&nbsp; Easily Install and Load the 'Tidymodels' Packages  
   "The *tidymodels* framework is a collection of packages for modeling and machine learning using tidyverse principles."
 
-* [keras](https://keras.rstudio.com/) and [Tensorflow](https://tensorflow.rstudio.com/) &nbsp;&nbsp; Open source Machine Learning platform  
+* [keras](https://keras.rstudio.com/) and [Tensorflow](https://tensorflow.rstudio.com/) &nbsp;&nbsp; Open-source Machine Learning Platforms  
 R interfaces to the software programs [Keras](https://keras.io/) and [TensorFlow](https://www.tensorflow.org/) for Machine Learning with deep neural networks.
 
 * [lightgbm](https://github.com/Microsoft/LightGBM) or [xgboost](https://cran.r-project.org/package=xgboost) &nbsp;&nbsp; (Extreme) Gradient Boosting  
@@ -24,6 +24,8 @@ R interfaces to the software programs [Keras](https://keras.io/) and [TensorFlow
 * Using Keras/TensorFlow with R
 
 * Bagging and Boosting
+
+* Bayesian Machine Learning
 
 * Functional Data Analysis
 
