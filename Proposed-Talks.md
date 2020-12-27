@@ -12,8 +12,11 @@ Please let us know which proposed talks you are interested in, which other theme
 * [keras](https://keras.rstudio.com/) and [Tensorflow](https://tensorflow.rstudio.com/) &nbsp;&nbsp; Open source Machine Learning platform  
 R interfaces to the software programs [Keras](https://keras.io/) and [TensorFlow](https://www.tensorflow.org/) for Machine Learning with deep neural networks.
 
-* [lightgbm](https://github.com/Microsoft/LightGBM) or [xgboost]() &nbsp;&nbsp; (Extreme) Gradient Boosting  
-  Tree based algorithms can be significantly improved by efficient implementations of gradient boosting frameworks. 
+* [lightgbm](https://github.com/Microsoft/LightGBM) or [xgboost](https://cran.r-project.org/package=xgboost) &nbsp;&nbsp; (Extreme) Gradient Boosting  
+  Tree based algorithms can be significantly improved by efficient implementations of gradient boosting frameworks.
+
+* [brms](https://cran.r-project.org/package=brms) &nbsp;&nbsp; Bayesian Regression Models using 'Stan'  
+  Fit Bayesian generalized (non-)linear multivariate multilevel models using 'Stan' for full Bayesian inference. A wide range of distributions and link functions are supported.
 
 
 ### Suggested themes
