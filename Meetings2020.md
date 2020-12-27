@@ -13,7 +13,7 @@ Material from these discussions can be found at the [mlr3examples](https://githu
 * _Tue, Nov 17_ &nbsp;&nbsp;&nbsp; Aspects of R and Julia
 * _Tue, Dec  8_ &nbsp;&nbsp;&nbsp; New Year's Reading List
 
-During the December meeting a 'Lightning Talk' was given about "Linear regression tree models", comparing `cubist()`in the *Cubist* package and `lmtree()` in the *partykit* package. Linear regression trees build a kind of decision tree whose leaves are linear models. See the [notes](https//rpubs.com/hwborchers/701464) on R-pubs.
+During the December meeting a 'Lightning Talk' was given about "Linear regression tree models", comparing `cubist()`in the *Cubist* package and `lmtree()` in the *partykit* package. Linear regression trees build a kind of decision tree whose leaves are linear models. See the [notes](https://rpubs.com/hwborchers/701464) on R-pubs.
 
 ### Externe Kurzvorträge
 
