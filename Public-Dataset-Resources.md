@@ -18,6 +18,8 @@
 
 * Hyndman's [Time  series data library](https://robjhyndman.com/tsdl/)
 
+* UEA/UCR's [Time series classification datasets](http://www.timeseriesclassification.com/)
+
 ## Government Datasets
 
   * [EU Open data portal](https://data.europa.eu/euodp/data/dataset)
