@@ -6,6 +6,9 @@
 
 * Lionbridge [AI Datasets](https://lionbridge.ai/datasets/)
 
+* Penn [Machine Learning Benchmarks](https://epistasislab.github.io/pmlb/) data collection  
+  with Github [repository](https://github.com/EpistasisLab/pmlb) and [pmlbr](https://github.com/EpistasisLab/pmlbr) R package
+
 * Wikipedia [Datasets for ML research](https://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research)
 
 * DataScience' [Best Public Datasets for Machine Learning](https://towardsai.net/p/machine-learning/best-datasets-for-machine-learning-and-data-science-d80e9f030279)
