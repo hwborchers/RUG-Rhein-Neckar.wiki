@@ -21,6 +21,8 @@
 
 * Hyndman's [Time  series data library](https://robjhyndman.com/tsdl/)
 
+* Eamon's UCR [Time series classification archive](https://www.cs.ucr.edu/~eamonn/time_series_data_2018/)
+
 * UEA/UCR's [Time series classification datasets](http://www.timeseriesclassification.com/)
 
 ## Government Datasets
