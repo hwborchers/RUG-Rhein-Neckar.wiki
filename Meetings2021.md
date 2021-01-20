@@ -1,12 +1,15 @@
 ## Meetings 2021
 
-At the moment there are no planned meetings in 2021.
+**February Meeting** (Tue, Feb 16, preliminary)
 
-**January Meeting** (preliminary)
+* Lighning talks: Distill package, vote package, ...
+* Introduction to 'tidymodels'
+* R news, e.g., new packages, videos, or blog posts
+
+**January Meeting** (Tue, Jan 19)
 
 * Discuss next meetings: dates, topics, lightning talks, etc.
-* Lightning talks: *distill* package, *vote* package, ...
-* R news, e.g. interesting packages, videos, or blog posts
+* R news, e.g. events taking place at other R user groups
 * Question(s): How to find challenging datasets
 
 Proposed dates:
