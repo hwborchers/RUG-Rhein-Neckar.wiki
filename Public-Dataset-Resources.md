@@ -10,6 +10,8 @@
 
 * Kaggle [Datasets](https://www.kaggle.com/datasets)
 
+* R for Data Science [Tidy Tuesday](https://github.com/rfordatascience/tidytuesday)
+
 * Lionbridge [AI Datasets](https://lionbridge.ai/datasets/)
 
 * [OpenML](https://www.openml.org/) (Open Machine Learning) platform
